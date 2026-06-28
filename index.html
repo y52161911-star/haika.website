@@ -1,0 +1,294 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="HAIKA Unisex Salon business website with services, gallery, offers, booking, and contact details.">
+    <title>HAIKA Unisex Salon</title>
+    <link rel="preconnect" href="https://images.unsplash.com">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <div class="site-shell">
+      <header class="topbar" data-header>
+        <a class="brand" href="#home" aria-label="HAIKA Unisex Salon home">
+          <span class="brand-mark">H</span>
+          <span>
+            <strong>HAIKA</strong>
+            <small>Unisex Salon</small>
+          </span>
+        </a>
+
+        <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" data-menu-toggle>
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <nav class="nav-links" data-nav>
+          <a href="#services">Services</a>
+          <a href="#gallery">Gallery</a>
+          <a href="#stylists">Stylists</a>
+          <a href="#booking">Book</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </header>
+
+      <main>
+        <section class="hero" id="home" aria-label="HAIKA salon introduction">
+          <canvas id="salon-3d" aria-hidden="true"></canvas>
+          <div class="hero-shade"></div>
+          <div class="hero-content">
+            <p class="eyebrow">Premium cuts, color, skin care, and grooming</p>
+            <h1>HAIKA UNISEX SALON</h1>
+            <p class="hero-copy">
+              A polished salon experience for everyday confidence, event-ready styling, and careful self-care.
+            </p>
+            <div class="hero-actions">
+              <a class="btn primary" href="#booking">Book appointment</a>
+              <a class="btn secondary" href="#services">Explore services</a>
+            </div>
+          </div>
+          <div class="hero-panel" aria-label="Today at Haika">
+            <span>Open today</span>
+            <strong>10:00 AM - 9:00 PM</strong>
+            <small>Walk-ins welcome, bookings preferred</small>
+          </div>
+        </section>
+
+        <section class="intro-band" aria-label="Salon highlights">
+          <div class="intro-item">
+            <strong>14+</strong>
+            <span>signature services</span>
+          </div>
+          <div class="intro-item">
+            <strong>4.9</strong>
+            <span>guest rating</span>
+          </div>
+          <div class="intro-item">
+            <strong>100%</strong>
+            <span>hygiene focused</span>
+          </div>
+          <div class="intro-item">
+            <strong>Unisex</strong>
+            <span>beauty and grooming</span>
+          </div>
+        </section>
+
+        <section class="section services-section" id="services">
+          <div class="section-heading">
+            <p class="eyebrow">What we do</p>
+            <h2>Services designed for your look, texture, and routine.</h2>
+          </div>
+
+          <div class="service-grid">
+            <article class="service-card">
+              <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1000&q=80" alt="Salon stylist drying hair">
+              <div>
+                <span>Hair</span>
+                <h3>Cut, style, blow dry</h3>
+                <p>Face-framing cuts, smooth blowouts, party styling, and texture-friendly finishing.</p>
+                <button type="button" data-service="Hair cut and styling">Book this</button>
+              </div>
+            </article>
+
+            <article class="service-card">
+              <img src="https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?auto=format&fit=crop&w=1000&q=80" alt="Professional makeup brushes and cosmetics">
+              <div>
+                <span>Beauty</span>
+                <h3>Facial, makeup, bridal</h3>
+                <p>Fresh skin care, party makeup, bridal prep, threading, waxing, and clean finishing.</p>
+                <button type="button" data-service="Facial and makeup">Book this</button>
+              </div>
+            </article>
+
+            <article class="service-card">
+              <img src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?auto=format&fit=crop&w=1000&q=80" alt="Barber trimming hair with clippers">
+              <div>
+                <span>Grooming</span>
+                <h3>Beard, shave, spa</h3>
+                <p>Sharp beard shaping, clean shaves, head massage, detan, and grooming packages.</p>
+                <button type="button" data-service="Men's grooming package">Book this</button>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="section experience-section">
+          <div class="experience-copy">
+            <p class="eyebrow">The Haika feel</p>
+            <h2>Modern, calm, and camera-ready from the first mirror check.</h2>
+            <p>
+              The site is built to show what customers want to know quickly: the vibe, the services, price signals,
+              available timings, and an easy way to book. Replace the placeholder contact details with your real salon
+              phone, address, and map when ready.
+            </p>
+          </div>
+          <div class="tilt-stack" data-tilt>
+            <img class="tilt-photo photo-one" src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=900&q=80" alt="Modern salon interior">
+            <img class="tilt-photo photo-two" src="https://images.unsplash.com/photo-1562322140-8baeececf3df?auto=format&fit=crop&w=900&q=80" alt="Salon hair styling close up">
+          </div>
+        </section>
+
+        <section class="section price-section" aria-label="Popular packages">
+          <div class="section-heading">
+            <p class="eyebrow">Popular packages</p>
+            <h2>Clear choices for busy days and special days.</h2>
+          </div>
+          <div class="price-grid">
+            <article class="price-card">
+              <span>Quick polish</span>
+              <h3>Everyday Glow</h3>
+              <p>Hair wash, blow dry, threading, and clean finish.</p>
+              <strong>From Rs. 799</strong>
+            </article>
+            <article class="price-card featured">
+              <span>Best value</span>
+              <h3>Style Refresh</h3>
+              <p>Haircut, spa, detan, beard or brow shaping, and styling.</p>
+              <strong>From Rs. 1,499</strong>
+            </article>
+            <article class="price-card">
+              <span>Event ready</span>
+              <h3>Celebration Look</h3>
+              <p>Party makeup, hair styling, skin prep, and saree drape add-on.</p>
+              <strong>From Rs. 2,999</strong>
+            </article>
+          </div>
+        </section>
+
+        <section class="section gallery-section" id="gallery">
+          <div class="section-heading">
+            <p class="eyebrow">Gallery</p>
+            <h2>Photos that suit a salon website: hair, makeup, grooming, and ambience.</h2>
+          </div>
+          <div class="filter-row" role="tablist" aria-label="Gallery filters">
+            <button class="active" type="button" data-filter="all">All</button>
+            <button type="button" data-filter="hair">Hair</button>
+            <button type="button" data-filter="beauty">Beauty</button>
+            <button type="button" data-filter="grooming">Grooming</button>
+          </div>
+          <div class="gallery-grid">
+            <figure data-category="hair">
+              <img src="https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?auto=format&fit=crop&w=900&q=80" alt="Finished hair styling">
+              <figcaption>Gloss finish</figcaption>
+            </figure>
+            <figure data-category="beauty">
+              <img src="https://images.unsplash.com/photo-1522338242992-e1a54906a8da?auto=format&fit=crop&w=900&q=80" alt="Makeup application close up">
+              <figcaption>Soft glam</figcaption>
+            </figure>
+            <figure data-category="grooming">
+              <img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=900&q=80" alt="Barber tools and grooming setup">
+              <figcaption>Sharp grooming</figcaption>
+            </figure>
+            <figure data-category="hair">
+              <img src="https://images.unsplash.com/photo-1580618672591-eb180b1a973f?auto=format&fit=crop&w=900&q=80" alt="Salon hair color service">
+              <figcaption>Color care</figcaption>
+            </figure>
+            <figure data-category="beauty">
+              <img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=900&q=80" alt="Spa facial treatment">
+              <figcaption>Skin ritual</figcaption>
+            </figure>
+            <figure data-category="grooming">
+              <img src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&w=900&q=80" alt="Barber chair and salon mirror">
+              <figcaption>Clean finish</figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <section class="section stylists-section" id="stylists">
+          <div class="section-heading">
+            <p class="eyebrow">Team</p>
+            <h2>Specialists for hair, beauty, and grooming.</h2>
+          </div>
+          <div class="team-grid">
+            <article>
+              <img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=700&q=80" alt="Professional salon consultant">
+              <h3>Aisha</h3>
+              <p>Hair color and event styling</p>
+            </article>
+            <article>
+              <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=700&q=80" alt="Professional grooming specialist">
+              <h3>Kabir</h3>
+              <p>Grooming and beard design</p>
+            </article>
+            <article>
+              <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=700&q=80" alt="Professional beauty specialist">
+              <h3>Mira</h3>
+              <p>Skin care and bridal makeup</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="section booking-section" id="booking">
+          <div class="booking-copy">
+            <p class="eyebrow">Book your chair</p>
+            <h2>Send an appointment request in under a minute.</h2>
+            <p>
+              This form validates details, saves each request in the browser, and gives a confirmation message. A backend,
+              WhatsApp number, or email service can be connected later.
+            </p>
+          </div>
+          <form class="booking-form" data-booking-form>
+            <label>
+              Full name
+              <input name="name" type="text" autocomplete="name" placeholder="Your name" required>
+            </label>
+            <label>
+              Phone
+              <input name="phone" type="tel" autocomplete="tel" placeholder="+91 98765 43210" required>
+            </label>
+            <label>
+              Service
+              <select name="service" required>
+                <option value="">Choose a service</option>
+                <option>Hair cut and styling</option>
+                <option>Hair color</option>
+                <option>Facial and makeup</option>
+                <option>Bridal package</option>
+                <option>Men's grooming package</option>
+                <option>Spa and skin care</option>
+              </select>
+            </label>
+            <div class="form-row">
+              <label>
+                Date
+                <input name="date" type="date" required>
+              </label>
+              <label>
+                Time
+                <input name="time" type="time" required>
+              </label>
+            </div>
+            <label>
+              Message
+              <textarea name="message" rows="4" placeholder="Tell us your preferred stylist or occasion"></textarea>
+            </label>
+            <button class="btn primary" type="submit">Request booking</button>
+            <p class="form-status" role="status" aria-live="polite" data-form-status></p>
+          </form>
+        </section>
+
+        <section class="contact-band" id="contact">
+          <div>
+            <p class="eyebrow">Visit us</p>
+            <h2>HAIKA Unisex Salon</h2>
+          </div>
+          <address>
+            Main Market, Your City<br>
+            Phone: <a href="tel:+919876543210">+91 98765 43210</a><br>
+            Email: <a href="mailto:hello@haikasalon.com">hello@haikasalon.com</a>
+          </address>
+          <a class="btn secondary" href="https://www.google.com/maps/search/?api=1&query=HAIKA%20Unisex%20Salon" target="_blank" rel="noreferrer">Open map</a>
+        </section>
+      </main>
+
+      <footer>
+        <p>HAIKA UNISEX SALON</p>
+        <p>Premium salon website template. Update contact details before publishing.</p>
+      </footer>
+    </div>
+
+    <script type="module" src="script.js"></script>
+  </body>
+</html>
